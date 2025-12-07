@@ -34,7 +34,7 @@ Discover and learn about any topic 🔖🎓
 - 🐋 **Docker Compose** for development and production.
 - 📞 **NGINX** as reverse proxy / load balancer.
 - 🚢 Deployment instructions using **Docker Compose**, including how to set up a frontend **NGINX** proxy to handle automatic HTTPS certificates.
-- 🏭 **CI (continuous integration)** and **CD (continuous deployment)** based on **GitHub Actions**
+- 🏭 **CI (continuous integration)** and **CD (continuous deployment)** based on **GitHub Actions**.
 - 🚨 **Sentry** implemented for real-time error tracking and performance monitoring across all environments.
 
 ### 🧩 Third-Party Integrations
